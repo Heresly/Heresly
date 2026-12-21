@@ -1,4 +1,18 @@
-## Hi there 👋
+## Who am I?
+
+<img width="4694" height="2096" alt="pexels-pixabay-163100" src="https://github.com/user-attachments/assets/a6e807c8-51b9-467e-8a1d-63dac2837f0c" />
+
+Hello I'm Lin Yu! Current undergraduate who's an aspiring electrical engineer.
+***
+
+
+
+
+**🛠️ My skills**
+
+* Microsoft 365
+* Matlab & Fusion
+* Python & JavaScript
 
 <!--
 **Heresly/Heresly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
